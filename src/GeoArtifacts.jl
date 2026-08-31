@@ -6,7 +6,6 @@ module GeoArtifacts
 
 include("gadm.jl")
 include("naturalearth.jl")
-include("geobr.jl")
 
 function __init__()
   # make sure datasets are always downloaded
@@ -14,6 +13,6 @@ function __init__()
   ENV["DATADEPS_ALWAYS_ACCEPT"] = true
 end
 
-export GADM, NaturalEarth, GeoBR
+export GADM, NaturalEarth
 
 end
