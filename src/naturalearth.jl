@@ -48,8 +48,8 @@ Please check the docstring of each function for more details:
 module NaturalEarth
 
 using GeoIO
-using DataDeps
 using TableTransforms
+using DataDeps
 using Tables
 using CSV
 

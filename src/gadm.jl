@@ -15,7 +15,6 @@ Please check the docstring of each function for more details:
 module GADM
 
 using GeoIO
-using GeoTables
 using TableTransforms
 using Countries
 using DataDeps
