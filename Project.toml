@@ -1,6 +1,6 @@
 name = "GeoArtifacts"
 uuid = "2a3f1dca-97a5-4513-bfd8-b69f0106a87e"
-version = "1.4.1"
+version = "1.4.2"
 authors = ["Elias Carvalho <eliascarvdev@gmail.com> and contributors"]
 
 [deps]
@@ -14,7 +14,7 @@ Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
 [compat]
 CSV = "0.10.17"
 Countries = "0.3"
-DataDeps = "0.7"
+DataDeps = "1.0"
 GeoIO = "1.21"
 TableTransforms = "1.33"
 Tables = "1.12"
