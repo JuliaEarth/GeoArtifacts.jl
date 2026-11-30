@@ -14,7 +14,7 @@ Tables = "bd369af6-aec1-5ad0-b16a-f7cc5008161c"
 [compat]
 CSV = "0.10.17"
 Countries = "0.3"
-DataDeps = "0.7"
+DataDeps = "0.7, 1.1"
 GeoIO = "1.21"
 TableTransforms = "1.33"
 Tables = "1.12"
